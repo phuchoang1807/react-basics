@@ -1,0 +1,7 @@
+body{margin:0;font-family:system-ui,Segoe UI,Roboto,Inter,Arial,sans-serif}
+.container{max-width:900px;margin:24px auto;padding:0 16px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.nav a{padding:6px 10px;border:1px solid #ddd;border-radius:10px;text-decoration:none;color:#111}
+.card{border:1px solid #eee;border-radius:14px;padding:16px}
+.btn{padding:6px 10px;border:1px solid #ddd;border-radius:10px;background:#fff;cursor:pointer}
+.hint{color:#666;font-size:14px}
